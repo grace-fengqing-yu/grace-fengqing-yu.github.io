@@ -7,7 +7,7 @@ subtitle:
 
 profile:
   align: left
-  image: IMG_0606.jpg
+  image: Fengqing_Yu_Headshot.jpg
   image_circular: false # crops the image to make it circular
   # address: >
   #   <p>555 your office number</p>

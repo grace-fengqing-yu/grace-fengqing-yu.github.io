@@ -7,10 +7,8 @@ subtitle:
 
 profile:
   align: left
-  image: profolio_picture.jpg
+  image: Fengqing_Yu_Headshot.jpg
   image_circular: false # crops the image to make it circular
-  address: >
-    <p>Laguna Beach, California</p>
   # address: >
   #   <p>555 your office number</p>
   #   <p>123 your address street</p>
@@ -24,11 +22,9 @@ social: false  # includes social icons at the bottom of the page
 ---
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
-Hello! I'm a first-year Ph.D. student in Computation and Neural Systems at the California Institute of Technology.
+Hi! I'm a third-year Ph.D. student in Computation and Neural Systems at Caltech, working in [Prof. Matt Thomson](https://thomsonlab.caltech.edu/)'s group. I am interested in studying self-organization in non-equilibrium biological systems and the general principles that govern their dynamics. I combine computational modeling with in vitro reconstitution experiments to characterize and predict dynamics in microtubule-motor systems across stationary and non-stationary regimes.
 
-I want to understand the dynamics and mechanisms underlying biological processes. I approach this through machine learning techniques and physics-inspired mechanistic models. Currently, I am working on trajectory inference using single-cell RNA-seq data.
-
-I love to explore interdisciplinary problems. In the past, I've had the privilege of working on computational neuroscience with [Prof. Maged Goubran](https://aiconslab.github.io/), drug response prediction with [Prof. Benjamin Haibe-Kains](https://www.bhklab.ca/). Earlier, I also explored astrostatistics with [Prof. Ting Li](https://sazabi4.github.io/) & [Prof. Joshua Speagle](https://joshspeagle.com/), as well as bioprinting with [Dr. Zongjie Wang](https://scholar.google.com/citations?user=h90fpFAAAAAJ&hl=en).
+I love to explore interdisciplinary problems. In the past, I've had the privilege of working on astrostatistics with [Prof. Ting Li](https://sazabi4.github.io/) & [Prof. Joshua Speagle](https://joshspeagle.com/), computational neuroscience with [Prof. Maged Goubran](https://aiconslab.github.io/), bioprinting with [Dr. Zongjie Wang](https://scholar.google.com/citations?user=h90fpFAAAAAJ&hl=en), and drug response prediction with [Prof. Benjamin Haibe-Kains](https://www.bhklab.ca/).
 
 Links: [Email](mailto:fyu2@caltech.edu) \| [Google Scholar](https://scholar.google.ca/citations?user=BczAniIAAAAJ&hl=en) \| [LinkedIn](https://www.linkedin.com/in/grace-fengqing-yu-404679219/)
 

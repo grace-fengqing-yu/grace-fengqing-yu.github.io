@@ -172,7 +172,7 @@ collections:
     output: true
     permalink: /news/:path/
   projects:
-    output: true
+    output: false  # project pages hidden for now; set to true to restore
     permalink: /projects/:path/
 
 # collections:

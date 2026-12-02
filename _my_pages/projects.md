@@ -3,6 +3,7 @@ layout: page
 title: projects
 permalink: /projects/
 description: Research projects, current and past.
+published: false  # projects page hidden for now; remove this line to restore
 nav: true
 nav_order: 2
 display_categories: [current, past]

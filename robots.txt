@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://github.com/grace-fengqing-yu/grace-fengqing-yu.github.io.git/sitemap.xml
+Sitemap: https://grace-fengqing-yu.github.io/sitemap.xml

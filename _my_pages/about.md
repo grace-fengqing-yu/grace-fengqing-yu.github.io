@@ -9,8 +9,7 @@ profile:
   image: Fengqing_Yu_Headshot.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>Division of Biology and Biological Engineering</p>
-    <p>Caltech, Pasadena, CA</p>
+    <p>Pasadena, CA</p>
     <p><a href="mailto:fyu2@caltech.edu">fyu2@caltech.edu</a></p>
 
 news: true  # includes a list of news items
@@ -34,6 +33,6 @@ Before Caltech, I earned an Honours B.Sc. in Computer Science (Specialist) from 
 <a class="btn btn-sm z-depth-0 border" href="{{ '/assets/pdf/Fengqing_Yu_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i>&nbsp;CV</a>
 <a class="btn btn-sm z-depth-0 border" href="https://scholar.google.com/citations?user=BczAniIAAAAJ" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i>&nbsp;Google Scholar</a>
 <a class="btn btn-sm z-depth-0 border" href="https://orcid.org/0009-0008-3535-7356" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid"></i>&nbsp;ORCID</a>
-<a class="btn btn-sm z-depth-0 border" href="https://www.linkedin.com/in/grace-fengqing-yu-404679219/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i>&nbsp;LinkedIn</a>
+<a class="btn btn-sm z-depth-0 border" href="https://www.linkedin.com/in/fengqing-yu-404679219/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i>&nbsp;LinkedIn</a>
 <a class="btn btn-sm z-depth-0 border" href="mailto:fyu2@caltech.edu"><i class="fas fa-envelope"></i>&nbsp;Email</a>
 </p>

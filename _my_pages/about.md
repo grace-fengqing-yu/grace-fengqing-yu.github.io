@@ -25,8 +25,6 @@ I study how self-organization and collective behavior emerge from local interact
 
 Before Caltech, I earned an Honours B.Sc. in Computer Science (Specialist) from the [University of Toronto](https://www.utoronto.ca/). There I worked on interdisciplinary problems: astrostatistics with [Prof. Ting Li](https://sazabi4.github.io/) and [Prof. Joshua Speagle](https://joshspeagle.com/), 3D microscopy and computational neuroscience with [Prof. Maged Goubran](https://aiconslab.github.io/), drug-response prediction with [Prof. Benjamin Haibe-Kains](https://www.bhklab.ca/), and bioprinting with [Dr. Zongjie Wang](https://scholar.google.com/citations?user=h90fpFAAAAAJ&hl=en). At Caltech I also rotated with [Prof. Pietro Perona](https://www.vision.caltech.edu/), studying data efficiency in fine-grained recognition.
 
-Research interests: active matter · self-organization · nonequilibrium dynamics · phase transitions · machine learning for physical and biological systems · in vitro reconstitution
-
 <p class="mt-3">
 <a class="btn btn-sm z-depth-0 border" href="{{ '/assets/pdf/Fengqing_Yu_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i>&nbsp;CV</a>
 <a class="btn btn-sm z-depth-0 border" href="https://scholar.google.com/citations?user=BczAniIAAAAJ" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i>&nbsp;Google Scholar</a>

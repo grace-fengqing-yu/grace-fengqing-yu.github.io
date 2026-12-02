@@ -1,144 +1,141 @@
+# Rendered on /cv/. Keep in sync with assets/pdf/Fengqing_Yu_CV.pdf.
+
 - title: General Information
   type: map
   contents:
     - name: Full Name
       value: Fengqing (Grace) Yu
-    # - name: Date of Birth
-    #   value: 14th March 1879
+    - name: Position
+      value: Ph.D. Student, Computation and Neural Systems, Caltech
+    - name: Email
+      value: fyu2@caltech.edu
     - name: Languages
       value: English, Chinese
 
 - title: Research Interests
   type: list
   contents:
-    - statistical and ML models for heterogeneous/noisy/multi-modal data
+    - I study how self-organization and collective behavior emerge from local interactions in active matter and non-equilibrium biological systems, and the general principles that govern their dynamics.
+    - I combine machine learning with in vitro reconstitution experiments to characterize and predict microtubule–motor dynamics and phase transitions across stationary and non-stationary regimes.
 
 - title: Education
   type: time_table
   contents:
-    - title: Computation and Neural Systems, Ph.D. student
-      institution: California Institute of Technology, Pasadena, United States
-      year: 2024 - 
-      # description:
-      #   - title: Computer Science Specialist
-      #     contents:
-      #       - GPA 3.96/4.0 
-      #       - Dean's List Scholar (2021-2024)
-
-    - title: Honours Bachelor of Science (HBSc)
-      institution: University of Toronto, Toronto, Canada
-      year: 2020-2024
+    - title: Ph.D., Computation and Neural Systems
+      institution: California Institute of Technology, Pasadena, CA
+      year: 2024 – present
       description:
-        - title: Computer Science Specialist
-          contents:
-            - GPA 3.96/4.0 
-            - Dean's List Scholar (2021-2024)
-    # - title: Federal teaching diploma
-    #   institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-    #   year: 1900
-    #   description:
-    #     - Description 1.
-    #     - Description 2.
+        - "Advisor: Prof. Matt Thomson"
+    - title: Honours Bachelor of Science, Computer Science Specialist
+      institution: University of Toronto, Toronto, Canada
+      year: 2020 – 2024
+      description:
+        - GPA 3.96/4.0
+        - Dean's List Scholar, 2021–2024
 
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
-    - title: Research Intern @ Sunnybrook Health Sciences Centre, Toronto, Canada
-      institution: Supervised by Prof. Maged Goubran
-      year: May 2023 - June 2024
+    - title: Ph.D. Researcher, California Institute of Technology
+      institution: "Advisor: Prof. Matt Thomson"
+      year: Feb 2025 – present
       description:
-      - Leading the development of a 3D deep learning pipeline dedicated to the precise segmentation of
-        neuronal somas in whole-brain light sheet fluorescence microscopy rodent data
-      - Enhanced existing models by incorporating neuron density, resulting in a balanced approach that
-        aligns more closely with the requirements of neuroscientists and clinicians. Achieved superior results
-        compared to baseline models
-      - Created a novel UNet-based architecture with integration of small image patch dependencies into
-        the convolutional neural network, delivering optimal performance for processing large size microscopy
-        images
-    - title: Undergraduate Researcher @ Princess Margaret Cancer Centre
-      institution: Supervised by Prof. Benjamin Haibe-Kains, University Health Network (UHN), University of Toronto, Canada
-      year: Sept 2022 - Apr 2023
+        - Develop an active-matter foundation model, trained on the lab's large-scale ActiveDrops data across kinesin motors and motor combinations, that generalizes across stationary and non-stationary regimes (contraction, condensation, rotation, extensile flows) and to held-out motor concentrations and mixtures.
+        - Introduced kinetic-theory-inspired velocity-field supervision via local-displacement and speed-distribution alignment, cutting cumulative pixel MSE by 20% and speed-distribution KL by 50% over the strongest baselines.
+        - Showed that the model's latent embeddings form a data-driven phase map that automatically tracks time- and concentration-dependent phase transitions, which can be used to classify phases and detect phase switches.
+        - Run in vitro microtubule reconstitution experiments, including fluorescent tubulin labeling and cell-free (TXTL) droplet assays in which motor proteins are expressed from DNA; image contractile, extensile, and rotational phenotypes with fluorescence microscopy and quantify their flows with optical flow.
+    - title: Research Rotation, California Institute of Technology
+      institution: "Advisor: Prof. Pietro Perona"
+      year: Sep 2024 – Jan 2025
       description:
-      - Successfully re-implemented a previously published few-shot learning method for predicting drug responses
-      - Conducted thorough and comprehensive testing of the developed model across a wide range of datasets, 
-        including immortalized cell line data, in vitro patient-derived cell cultures, and clinical trial data, 
-        expanding the scope beyond the original publication
-      - Bridged the gap from cell-line data to real-world clinical data, showcasing the potential of few-shot
-        learning as a robust and promising tool in the medical field
-
-    - title: Research Intern @ Data Sciences Institute (DSI), Toronto, Canada
-      institution: Supervised by Prof. Ting Li and Prof. Joshua Speagle
-      year: May 2022 - Apr 2023
+        - Investigated data efficiency and knowledge transfer in fine-grained recognition using convolutional networks and vision transformers on insect species and handwritten Chinese characters.
+        - Examined how pretraining on related categories affects recognition of data-scarce categories.
+        - "Manuscript in preparation: Heads vs Tails – Fine-grained deep learning is still data-inefficient."
+    - title: Research Intern / Collaborator, Sunnybrook Research Institute, University of Toronto
+      institution: "Advisor: Prof. Maged Goubran"
+      year: May 2023 – present
       description:
-      - Developed a statistical model that incorporated both data and associated uncertainties, a crucial 
-        consideration for the analysis of survey data concerning stars at significant distances
-      - This model achieved remarkable success in the classification of blue horizontal branch stars at vast
-        distances, reaching beyond half a million light-years away, utilizing photometric data from Dark Energy Survey
-      - Constructed a 3-D model of the stellar halo in the Milky Way by using the predicted stars. The 
-        predicted stars were also provided as a valuable catalog for the astrostatistics and astronomy communities
-        for future research
-
-    - title: Undergraduate Researcher @ STEM Fellowship, Toronto, Canada
-      institution: Supervised by Dr. Zongjie Wang
-      year: Dec 2021 - Dec 2022
+        - Developed deep-learning approaches for 3D fluorescence microscopy analysis, including neuronal soma segmentation in teravoxel-scale whole-brain images.
+        - Contributed to work on brain-wide neuronal ensemble mapping (Nature Methods), self-supervised microscopy segmentation with noisy labels (ECCV), and single-axon-resolution connectome profiling (bioRxiv).
+    - title: Undergraduate Researcher, Princess Margaret Cancer Centre, University of Toronto
+      institution: "Advisor: Prof. Benjamin Haibe-Kains"
+      year: Sep 2022 – Apr 2023
       description:
-      - Conducted research in 3D bioprinting, with emphasis on its role in advancing personalized medicine
-        and exploring prevalent techniques like extrusion printing and digital light processing (DLP)
-      - Discussed the multifaceted applications of bioprinted constructs, including their utilization as 
-        personalized implants for regenerative medicine and as high-throughput drug development models for 
-        drug discovery
-      - Placed 1st in both Intraschool and National Indicium Research Conference Competition out of more
-        than 80 participating teams nation-wide
-
-    # - title: Undergraduate Researcher in Department of Statistical Sciences, University of Toronto, Canada
-    #   institution: Supervised by Prof. Pascal Tyrrell
-    #   year: Sept 2021 - Apr 2022
-    #   description:
-    #   - Trained a semi-supervised machine learning model for identifying major anatomical structures in musculoskeletal ultrasound images of knees
-    #   - Achieved a 50% reduction in the number of labeled images required, resulting in a cost-effective solution for landmarking the images
+        - Reproduced and evaluated a few-shot transfer-learning method for drug-response prediction across cell lines, patient-derived models, and clinical-trial datasets.
+        - Assessed generalization to new clinical contexts and contributed reusable evaluation resources; co-authored a reproducibility and reusability report in Nature Machine Intelligence.
+    - title: SUDS Scholar, Data Sciences Institute, University of Toronto
+      institution: "Advisors: Profs. Ting S. Li and Joshua S. Speagle"
+      year: May 2022 – Apr 2023
+      description:
+        - Developed a Bayesian mixture model to identify blue horizontal branch stars from Dark Energy Survey photometry while accounting for measurement uncertainty.
+        - Used the selected stars to infer the Milky Way stellar-halo density profile; published the work as first author in The Astrophysical Journal.
+    - title: Undergraduate Researcher, STEM Fellowship
+      institution: "Advisor: Dr. Zongjie Wang"
+      year: Dec 2021 – Dec 2022
+      description:
+        - Co-authored a review of 3D bioprinting for personalized medicine, covering fabrication methods, regenerative medicine, and drug-screening applications (equal contribution).
+        - Awarded first place in the national Indicium Research Conference competition.
 
 - title: Presentations
   type: time_table
   contents:
-    - title: 2023 Stellar Stats Workshop, Toronto, Canada
-      year: May 2023
-      description: Mapping the Milky Way halo with Blue Horizontal Branch stars
-    - title: 2023 Toronto Workshop on Reproducibility
+    - title: Predicting Active-Matter Dynamics through Local Displacement and Velocity-Distribution Alignment
+      institution: F. Yu, D. Larios, and M. Thomson
+      year: Dec 2026
+      description:
+        - "Posters, NeurIPS 2026 workshops: Sim2Science, Foundation Models for Temporal Systems (FMTS), and AI for Stochastic Dynamics"
+    - title: Mapping the Milky Way Halo with Blue Horizontal Branch Stars
+      institution: F. Yu, T. S. Li, and J. S. Speagle
+      year: 2023
+      description:
+        - Data Sciences Institute Research Day, Toronto, Sep 2023
+        - UofT Annual Stellar Stats Workshop, Toronto, May 2023
+    - title: Evaluating the Reproducibility and Reusability of Transfer Drug Response Workflows
+      institution: E. So, F. Yu, B. Wang, and B. Haibe-Kains
       year: Feb 2023
-      description: Evaluating the Reproducibility and Reusability of Transfer Drug Response Workflows
+      description:
+        - Toronto Workshop on Reproducibility
+    - title: 3D Bioprinting for Next-Generation Personalized Medicine
+      institution: E. H. Y. Lam, F. Yu, S. Zhu, and Z. Wang
+      year: Jul 2022
+      description:
+        - National Indicium Research Conference
+
+- title: Mentoring and Service
+  type: time_table
+  contents:
+    - title: Caltech SURF Research Mentor
+      year: 2025
+      description:
+        - Co-mentored Shravani A. Deshmukh with Prof. Pietro Perona on knowledge transfer in ResNets and vision transformers under asymmetric data distributions.
+    - title: Recognized Study Groups Leader, Faculty of Arts & Science, University of Toronto
+      year: 2020 – 2021
+      description:
+        - Organized weekly study sessions and collaborative learning activities.
 
 - title: Honors and Awards
   type: time_table
   contents:
     - year: 2023
-      items: 
-        - T-CAIREM AI in Medicine Summer Research Studentship, University of Toronto
-          # description: awarded to fund a summer research internship for AI in healthcare
-        - Hurvitz Brain Sciences Summer Student Award, Sunnybrook Research Institute (declined)
-          # description: awarded to fund a summer research internship in a hospital-based research program
-        - Ruth Reiffenstein Memorial Scholarship, University of Toronto
-          # description: awarded for academic standing
+      items:
+        - T-CAIREM AI in Medicine Summer Research Studentship ($7,200 CAD)
+        - Hurvitz Brain Sciences Summer Student Award ($3,000 CAD, declined)
+        - Ruth Reiffenstein Memorial Scholarship ($875 CAD)
+    - year: 2021 – 2023
+      items:
+        - New College In-Course Scholarships ($4,875 CAD)
     - year: 2022
-      items: 
-        - Summer Undergraduate Data Science (SUDS) Scholarship, Data Sciences Institute
-          # description: awarded to fund a summer research studentship with UofT faculty members
-        - First Place in the National Indicium Research Conference 2022, STEM Fellowship
-          # description: awarded to the winning team
-        - New college in-course scholarship (2021, 2022)
-          # description: awarded for academic standing
+      items:
+        - Summer Undergraduate Data Science (SUDS) Scholarship ($7,200 CAD)
+        - First Place, National Indicium Research Conference
     - year: 2020
-      items: 
-      - University of Toronto Scholars, University of Toronto
-        # description: awarded to UofT's outstanding students at admission
+      items:
+        - University of Toronto Scholars ($7,500 CAD)
 
-# - title: Academic Interests
-#   type: nested_list
-#   contents:
-#     - title: Topic 1.
-#       items: 
-#         - Description 1.
-#         - Description 2.
-#     - title: Topic 2.
-#       items:
-#         - Description 1.
-#         - Description 2.
+- title: Skills
+  type: map
+  contents:
+    - name: Computational
+      value: Python, PyTorch; deep generative models (flow matching), transformers; optical flow; Bayesian statistical modeling; high-performance computing
+    - name: Experimental
+      value: Microtubule reconstitution; fluorescent tubulin labeling; cell-free (TXTL) expression; fluorescence microscopy; automated liquid handling (I.DOT)

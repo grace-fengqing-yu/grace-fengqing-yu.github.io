@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Reproducibility and Reusability of Few-shot Learning for Transfer Drug Response Prediction
-description: Supervised by Prof. Benjamin Haibe-Kains, undergraduate research project.
+description: With Prof. Benjamin Haibe-Kains, Princess Margaret Cancer Centre. Published in Nature Machine Intelligence (2023).
 img: assets/img/drugs.png
 importance: 2
-category: work
+category: past
 
 ---
 Check out our paper on [*Nature Machine Intelligence*](https://www.nature.com/articles/s42256-023-00688-4) or [*bioRxiv*](https://www.biorxiv.org/content/10.1101/2023.07.06.547938v1)!
@@ -15,7 +15,7 @@ Check out our paper on [*Nature Machine Intelligence*](https://www.nature.com/ar
     </div>
 </div>
 <div class="caption">
-    Evaluation of drug response prediction with paclitaxel as an example. Here TCRP is compared against other conventional ML methods on diverse datasets, from cell lines, patient-derivated xenografts models, to clinical trials. 
+    Evaluation of drug response prediction with paclitaxel as an example. Here TCRP is compared against other conventional ML methods on diverse datasets, from cell lines, patient-derived xenografts models, to clinical trials. 
 </div>
 
 Cancer is difficult to treat due to its heterogeneity. Tumours are often composed of diverse

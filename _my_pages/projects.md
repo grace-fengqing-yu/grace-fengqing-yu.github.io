@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Projects that I have worked on.
+description: Research projects, current and past.
 nav: true
 nav_order: 2
-display_categories: [work, fun]
+display_categories: [current, past]
 horizontal: true
 ---
 

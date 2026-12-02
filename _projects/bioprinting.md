@@ -1,10 +1,10 @@
 ---
 layout: page
 title: 3D Bioprinting for Next-Generation Personalized Medicine
-description: Supervised by Dr. Zongjie Wang, supported by STEM fellowship Indicium research program.
+description: With Dr. Zongjie Wang, STEM Fellowship. Review in the International Journal of Molecular Sciences (2023); first place at the National Indicium Research Conference.
 img: assets/img/bioprinting_thumbnail.png
 importance: 4
-category: work
+category: past
 
 ---
 Check out our paper on [*International Journal of Molecular Sciences*](https://www.mdpi.com/1422-0067/24/7/6357)!

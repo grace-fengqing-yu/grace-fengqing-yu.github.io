@@ -1,6 +1,28 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Venue badges for publications (matched to the `abbr` field in papers.bib).
+"NeurIPS W":
+  url: https://neurips.cc/Conferences/2026
+  color: "#6a1b9a"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ECCV":
+  url: https://eccv.ecva.net/
+  color: "#1565c0"
+
+"Nat. Methods":
+  url: https://www.nature.com/nmeth/
+  color: "#c62828"
+
+"Nat. Mach. Intell.":
+  url: https://www.nature.com/natmachintell/
+  color: "#ad1457"
+
+"ApJ":
+  url: https://iopscience.iop.org/journal/0004-637X
+  color: "#00695c"
+
+"IJMS":
+  url: https://www.mdpi.com/journal/ijms
+  color: "#2e7d32"
+
+"bioRxiv":
+  url: https://www.biorxiv.org/
+  color: "#b71c1c"

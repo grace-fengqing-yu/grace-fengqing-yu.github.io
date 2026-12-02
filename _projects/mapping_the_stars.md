@@ -1,10 +1,10 @@
 ---
 layout: page
 title:  Mapping the Milky Way Halo with Blue Horizontal Branch Stars
-description: Supervised by Prof. Ting Li and Prof. Joshua Speagle, funded by 2022 Summer Undergraduate Data Science (SUDS) Opportunities Program, Data Sciences Institute (DSI).
+description: With Profs. Ting S. Li and Joshua S. Speagle, Data Sciences Institute. First-author paper in The Astrophysical Journal (2024); funded by the 2022 SUDS Scholarship.
 img: assets/img/milky_way_2.png
 importance: 3
-category: work
+category: past
 ---
 
 <div class="row">
@@ -23,6 +23,6 @@ The Milky Way halo provides unique constraints on fundamental physics and possib
 
 In this project, I worked on developing a statistical model to accurately classify blue horizontal branch (BHB) stars, which can probe the halo out to large distances (~1 million light years!), using photometric data. Based on the classifications, we can develop a 3-D model of the stellar halo of our galaxy.
 
-Check out this story [here](https://www.utoronto.ca/news/mapping-stars-helping-youth-escape-poverty-student-researchers-break-new-ground)! Our paper is also coming out soon, stay tuned!
+Check out this story [here](https://www.utoronto.ca/news/mapping-stars-helping-youth-escape-poverty-student-researchers-break-new-ground)! The work is published as a first-author paper in [*The Astrophysical Journal*](https://doi.org/10.3847/1538-4357/ad738f) (2024): we selected about 2,100 highly probable BHBs from Dark Energy Survey DR2 photometry and used them to map the stellar halo from 20 to 70 kpc.
 
 

@@ -33,27 +33,8 @@
         - GPA 3.96/4.0
         - Dean's List Scholar, 2021–2024
 
-- title: Research Experience
-  type: time_table
-  contents:
-    - title: Ph.D. Researcher, California Institute of Technology
-      institution: "Advisor: Prof. Matt Thomson"
-      year: Feb 2025 – present
-    - title: Research Rotation, California Institute of Technology
-      institution: "Advisor: Prof. Pietro Perona"
-      year: Sep 2024 – Jan 2025
-    - title: Research Intern / Collaborator, Sunnybrook Research Institute, University of Toronto
-      institution: "Advisor: Prof. Maged Goubran"
-      year: May 2023 – present
-    - title: Undergraduate Researcher, Princess Margaret Cancer Centre, University of Toronto
-      institution: "Advisor: Prof. Benjamin Haibe-Kains"
-      year: Sep 2022 – Apr 2023
-    - title: SUDS Scholar, Data Sciences Institute, University of Toronto
-      institution: "Advisors: Profs. Ting S. Li and Joshua S. Speagle"
-      year: May 2022 – Apr 2023
-    - title: Undergraduate Researcher, STEM Fellowship
-      institution: "Advisor: Dr. Zongjie Wang"
-      year: Dec 2021 – Dec 2022
+- title: Publications
+  type: publications  # rendered from _bibliography/papers.bib
 
 - title: Presentations
   type: time_table

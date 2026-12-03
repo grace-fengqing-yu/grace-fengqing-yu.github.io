@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student, <a href="https://www.cns.caltech.edu/">Computation and Neural Systems</a>, <a href="https://www.caltech.edu/">California Institute of Technology</a>
+subtitle: Ph.D. Student, <a href="https://www.bbe.caltech.edu/academics/cns">Computation and Neural Systems</a>, <a href="https://www.caltech.edu/">California Institute of Technology</a>
 
 profile:
   align: left
@@ -19,7 +19,7 @@ selected_projects: false
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hi! I'm a third-year Ph.D. student in [Computation and Neural Systems](https://www.cns.caltech.edu/) at Caltech, advised by [Prof. Matt Thomson](https://thomsonlab.caltech.edu/).
+Hi! I'm a third-year Ph.D. student in [Computation and Neural Systems](https://www.bbe.caltech.edu/academics/cns) at Caltech, advised by [Prof. Matt Thomson](https://thomsonlab.caltech.edu/).
 
 I study how self-organization and collective behavior emerge from local interactions in active matter and nonequilibrium biological systems, and the general principles that govern their dynamics. I combine machine learning with in vitro reconstitution experiments to characterize and predict microtubule–motor dynamics and phase transitions across stationary and non-stationary regimes.
 

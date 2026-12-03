@@ -23,7 +23,7 @@ Hi! I'm a third-year Ph.D. student in [Computation and Neural Systems](https://w
 
 I study how self-organization and collective behavior emerge from local interactions in active matter and nonequilibrium biological systems, and the general principles that govern their dynamics. I combine machine learning with in vitro reconstitution experiments to characterize and predict microtubule–motor dynamics and phase transitions across stationary and non-stationary regimes.
 
-Before Caltech, I earned an Honours B.Sc. in Computer Science (Specialist) from the [University of Toronto](https://www.utoronto.ca/). There I worked on interdisciplinary problems: astrostatistics with [Prof. Ting Li](https://sazabi4.github.io/) and [Prof. Joshua Speagle](https://joshspeagle.com/), 3D microscopy and computational neuroscience with [Prof. Maged Goubran](https://aiconslab.github.io/), drug-response prediction with [Prof. Benjamin Haibe-Kains](https://www.bhklab.ca/), and bioprinting with [Dr. Zongjie Wang](https://scholar.google.com/citations?user=h90fpFAAAAAJ&hl=en). At Caltech I also rotated with [Prof. Pietro Perona](https://www.vision.caltech.edu/), studying data efficiency in fine-grained recognition.
+Before Caltech, I earned an Honours B.Sc. in Computer Science (Specialist) from the [University of Toronto](https://www.utoronto.ca/).
 
 <p class="mt-3">
 <a class="btn btn-sm z-depth-0 border" href="{{ '/assets/pdf/Fengqing_Yu_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i>&nbsp;CV</a>

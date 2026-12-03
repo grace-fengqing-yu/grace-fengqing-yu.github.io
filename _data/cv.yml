@@ -39,42 +39,21 @@
     - title: Ph.D. Researcher, California Institute of Technology
       institution: "Advisor: Prof. Matt Thomson"
       year: Feb 2025 – present
-      description:
-        - Develop an active-matter foundation model, trained on the lab's large-scale ActiveDrops data across kinesin motors and motor combinations, that generalizes across stationary and non-stationary regimes (contraction, condensation, rotation, extensile flows) and to held-out motor concentrations and mixtures.
-        - Introduced kinetic-theory-inspired velocity-field supervision via local-displacement and speed-distribution alignment, cutting cumulative pixel MSE by 20% and speed-distribution KL by 50% over the strongest baselines.
-        - Showed that the model's latent embeddings form a data-driven phase map that automatically tracks time- and concentration-dependent phase transitions, which can be used to classify phases and detect phase switches.
-        - Run in vitro microtubule reconstitution experiments, including fluorescent tubulin labeling and cell-free (TXTL) droplet assays in which motor proteins are expressed from DNA; image contractile, extensile, and rotational phenotypes with fluorescence microscopy and quantify their flows with optical flow.
     - title: Research Rotation, California Institute of Technology
       institution: "Advisor: Prof. Pietro Perona"
       year: Sep 2024 – Jan 2025
-      description:
-        - Investigated data efficiency and knowledge transfer in fine-grained recognition using convolutional networks and vision transformers on insect species and handwritten Chinese characters.
-        - Examined how pretraining on related categories affects recognition of data-scarce categories.
-        - "Manuscript in preparation: Heads vs Tails – Fine-grained deep learning is still data-inefficient."
     - title: Research Intern / Collaborator, Sunnybrook Research Institute, University of Toronto
       institution: "Advisor: Prof. Maged Goubran"
       year: May 2023 – present
-      description:
-        - Developed deep-learning approaches for 3D fluorescence microscopy analysis, including neuronal soma segmentation in teravoxel-scale whole-brain images.
-        - Contributed to work on brain-wide neuronal ensemble mapping (Nature Methods), self-supervised microscopy segmentation with noisy labels (ECCV), and single-axon-resolution connectome profiling (bioRxiv).
     - title: Undergraduate Researcher, Princess Margaret Cancer Centre, University of Toronto
       institution: "Advisor: Prof. Benjamin Haibe-Kains"
       year: Sep 2022 – Apr 2023
-      description:
-        - Reproduced and evaluated a few-shot transfer-learning method for drug-response prediction across cell lines, patient-derived models, and clinical-trial datasets.
-        - Assessed generalization to new clinical contexts and contributed reusable evaluation resources; co-authored a reproducibility and reusability report in Nature Machine Intelligence.
     - title: SUDS Scholar, Data Sciences Institute, University of Toronto
       institution: "Advisors: Profs. Ting S. Li and Joshua S. Speagle"
       year: May 2022 – Apr 2023
-      description:
-        - Developed a Bayesian mixture model to identify blue horizontal branch stars from Dark Energy Survey photometry while accounting for measurement uncertainty.
-        - Used the selected stars to infer the Milky Way stellar-halo density profile; published the work as first author in The Astrophysical Journal.
     - title: Undergraduate Researcher, STEM Fellowship
       institution: "Advisor: Dr. Zongjie Wang"
       year: Dec 2021 – Dec 2022
-      description:
-        - Co-authored a review of 3D bioprinting for personalized medicine, covering fabrication methods, regenerative medicine, and drug-screening applications (equal contribution).
-        - Awarded first place in the national Indicium Research Conference competition.
 
 - title: Presentations
   type: time_table

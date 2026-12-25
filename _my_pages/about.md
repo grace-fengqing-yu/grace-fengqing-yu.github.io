@@ -23,7 +23,7 @@ Hi! I'm a third-year Ph.D. student in [Computation and Neural Systems](https://w
 
 I study how self-organization and collective behavior emerge from local interactions in active matter and nonequilibrium biological systems, and the general principles that govern their dynamics. I combine machine learning with in vitro reconstitution experiments to characterize and predict microtubule–motor dynamics and phase transitions across stationary and non-stationary regimes.
 
-Before Caltech, I earned an Honours B.Sc. in Computer Science (Specialist) from the [University of Toronto](https://www.utoronto.ca/).
+Before Caltech, I earned an HBSc in Computer Science from the [University of Toronto](https://www.utoronto.ca/).
 
 <p class="mt-3">
 <a class="btn btn-sm z-depth-0 border" href="{{ '/assets/pdf/Fengqing_Yu_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i>&nbsp;CV</a>
